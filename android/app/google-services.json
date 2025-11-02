@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "326752739621",
+    "project_id": "pharmamate-g11",
+    "storage_bucket": "pharmamate-g11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326752739621:android:4274fec0f26230708afacc",
+        "android_client_info": {
+          "package_name": "com.example.pharma_mate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxrHJvPEfeOLtSdMgwtxWEw8t5nx9Td20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
